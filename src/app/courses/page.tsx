@@ -19,7 +19,7 @@ export default function CoursesPage() {
     <main className="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
       <div className="mx-auto w-full max-w-4xl px-4 py-8 sm:px-8">
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-          <h1 className="text-3xl font-bold">My CPE Load</h1>
+          <h1 className="text-3xl font-bold">Computer Engineering Study Load</h1>
           <ThemeToggle />
         </div>
 
