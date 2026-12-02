@@ -1,0 +1,41 @@
+import CourseCard from "@/components/CourseCard";
+import LoadPlanner from "@/components/LoadPlanner";
+import ThemeToggle from "@/components/ThemeToggle";
+
+// No "use client" here: this page stays a Server Component
+export default function CoursesPage() {
+  // CIT-U CPE 1st Sem Load Dataset (each course has a unique id)
+  const courses = [
+    { id: "c1", code: "CPEPE361", title: "Software Dev 1", units: 3 },
+    { id: "c2", code: "CPE363", title: "Software Design", units: 3 },
+    { id: "c3", code: "ES085", title: "Computer Prog 2", units: 2 },
+    { id: "c4", code: "CPE463", title: "Computer Arch", units: 4 },
+  ];
+
+  // Total units on offer, used by the load summary as 100%
+  const maxUnits = courses.reduce((sum, course) => sum + course.units, 0);
+
+  return (
+    <main className="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+      <div className="mx-auto w-full max-w-4xl px-4 py-8 sm:px-8">
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+          <h1 className="text-3xl font-bold">My CPE Load</h1>
+          <ThemeToggle />
+        </div>
+
+        <LoadPlanner maxUnits={maxUnits}>
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            {courses.map((course) => (
+              <CourseCard
+                key={course.id}
+                code={course.code}
+                title={course.title}
+                units={course.units}
+              />
+            ))}
+          </div>
+        </LoadPlanner>
+      </div>
+    </main>
+  );
+}
