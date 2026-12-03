@@ -17,7 +17,11 @@ Check a production build before deploying: `npm run build` then `npm start`.
 |---|---|
 | `src/app/courses/page.tsx` | Server Component: course objects, `.map()`, keys, props |
 | `src/components/CourseCard.tsx` | Client Component: typed props, `useState(false)`, ternary label |
+<<<<<<< HEAD
 | `src/components/LoadPlanner.tsx` | Client Component: enrolled-units total and course search (personal features) |
+=======
+| `src/components/LoadPlanner.tsx` | Client Component: enrolled-units total (personal feature) |
+>>>>>>> 9e3d795e34e5727d960c5c86bbc99444ab70ea66
 | `src/components/ThemeToggle.tsx` | Client Component: light/dark mode button (saved in the browser) |
 | `src/app/layout.tsx` | Applies the saved or device theme before the page paints |
 | `src/app/page.tsx` | Makes the root URL open the planner |
@@ -42,7 +46,10 @@ Check a production build before deploying: `npm run build` then `npm start`.
 - [ ] Page opens with no login and styles are applied
 - [ ] Each of the four cards enrolls and drops independently
 - [ ] Unit total updates (CPEPE361 + CPE463 = 7 of 12)
+<<<<<<< HEAD
 - [ ] Search box filters the cards (try `arch`, `CPE`, and a word that matches nothing); enrolled cards keep their state after clearing the search
 - [ ] Greeting shows "Greetings! Denver James"
+=======
+>>>>>>> 9e3d795e34e5727d960c5c86bbc99444ab70ea66
 - [ ] Dark mode button switches the theme and it is still there after a refresh
 - [ ] Phone (~375px) and desktop: no horizontal scrolling, buttons easy to tap

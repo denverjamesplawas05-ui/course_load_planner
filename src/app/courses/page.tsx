@@ -12,8 +12,11 @@ export default function CoursesPage() {
     { id: "c4", code: "CPE463", title: "Computer Arch", units: 4 },
   ];
 
+<<<<<<< HEAD
   const studentName = "Denver James";
 
+=======
+>>>>>>> 9e3d795e34e5727d960c5c86bbc99444ab70ea66
   // Total units on offer, used by the load summary as 100%
   const maxUnits = courses.reduce((sum, course) => sum + course.units, 0);
 
@@ -21,6 +24,7 @@ export default function CoursesPage() {
     <main className="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
       <div className="mx-auto w-full max-w-4xl px-4 py-8 sm:px-8">
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+<<<<<<< HEAD
           <div>
             <p className="text-lg font-semibold text-[#7a1f2b] dark:text-[#f0a8b3]">
               Greetings! {studentName}
@@ -31,6 +35,13 @@ export default function CoursesPage() {
         </div>
 
         <LoadPlanner maxUnits={maxUnits} courses={courses}>
+=======
+          <h1 className="text-3xl font-bold">Computer Engineering Study Load</h1>
+          <ThemeToggle />
+        </div>
+
+        <LoadPlanner maxUnits={maxUnits}>
+>>>>>>> 9e3d795e34e5727d960c5c86bbc99444ab70ea66
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             {courses.map((course) => (
               <CourseCard
